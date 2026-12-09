@@ -10,14 +10,14 @@ export default function WelcomePage({ onStart }: WelcomePageProps) {
       <div className="welcome-main">
         <p className="welcome-eyebrow">DIGITAL ADVOCACY STUDIO</p>
 
-        <h1>Turn concern into action in minutes.</h1>
+        <h1>Ready to make a change?</h1>
 
         <p className="welcome-description">
-          Turn an issue you care about into a structured, actionable advocacy campaign.
+          Build a structured advocacy campaign plan around an issue you care about in minutes
         </p>
 
         <button className="welcome-start" type="button" onClick={onStart}>
-          Start here
+          Start your campaign
         </button>
       </div>
     </div>

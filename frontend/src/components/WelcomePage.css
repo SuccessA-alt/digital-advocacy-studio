@@ -90,7 +90,7 @@
 }
 
 .welcome-main h1 {
-  max-width: 620px;
+  max-width: 100%;
   margin: 0 auto;
   color: var(--text);
   font-size: clamp(2.25rem, 5vw, 3.5rem);
